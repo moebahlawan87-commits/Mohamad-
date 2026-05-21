@@ -1,0 +1,13 @@
+{
+  "name": "ai-grammar-check-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend that runs the Claude grammar check so the mobile app needs no API key.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
